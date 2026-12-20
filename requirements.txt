@@ -1,0 +1,2 @@
+huggingface_hub>=0.26,<2
+pyarrow>=17,<25
